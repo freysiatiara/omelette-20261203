@@ -11,7 +11,7 @@ import os
 # Exact amounts, times and heat; two variations; three tips.
 ENTRY = (
     "The 90-Second French Omelette\n"
-    "3 large eggs (150g), 15g cold butter, 1 tbsp cold water, pinch salt, "
+    "3 large eggs (150g), 10g cold butter, 1 tbsp cold water, pinch salt, "
     "20g grated Gruyere, 1 tbsp chives.\n"
     "Whisk eggs, water, salt 30 sec until uniform. Melt 10g butter in a "
     "20cm nonstick pan on medium-low until foaming, about 30 sec, never "

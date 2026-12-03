@@ -41,7 +41,7 @@ Round 2:
 ## Winner — full text (933 characters, under the 1000 cap)
 
 The 90-Second French Omelette
-3 large eggs (150g), 15g cold butter, 1 tbsp cold water, pinch salt, 20g grated Gruyere, 1 tbsp chives.
+3 large eggs (150g), 10g cold butter, 1 tbsp cold water, pinch salt, 20g grated Gruyere, 1 tbsp chives.
 Whisk eggs, water, salt 30 sec until uniform. Melt 10g butter in a 20cm nonstick pan on medium-low until foaming, about 30 sec, never browning. Pour in eggs; stir with a fork 20 sec, scraping edges, until softly thickened like custard. Stop stirring, tilt and shake 10 sec to level. Scatter cheese and chives on the near half, fold the far half over, slide onto a warm plate, rest 30 sec: carryover heat finishes it glossy, never rubbery.
 Variations: (1) Cacio e pepe: swap Gruyere for 20g pecorino plus cracked black pepper. (2) Miso mushroom: saute 40g sliced mushrooms in butter 2 min, stir in 1 tsp white miso.
 Tips: (1) Cold water makes steam, and steam puffs the eggs. (2) Pull it off the heat while it still looks underdone. (3) Warm the plate first: a cold plate shocks a hot omelette stiff.
